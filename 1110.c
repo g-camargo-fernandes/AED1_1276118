@@ -5,6 +5,7 @@ Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1110
 Data        : 28/08/2026
 Objetivo    : Pegar a primeira carta de um baralho e jogar fora, e colocar a segunda no fundo até que sobre só uma carta
+Uso de IA   : Não utilizei
 -------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
